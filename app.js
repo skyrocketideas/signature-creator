@@ -5,6 +5,13 @@ const LOCKED_LOGO_PATH = "assets/fkp-logo-blue-email.png";
 
 const campaignPresets = [
   {
+    id: "dopamine-land",
+    label: "Dopamine Land",
+    color: "#7934b8",
+    image: "assets/dopamine-land.png",
+    link: "https://dopaminelandexperience.com/",
+  },
+  {
     id: "vikings",
     label: "Vikings",
     color: "#5130b8",
